@@ -6,26 +6,27 @@ Generate a sample application (e.g., a simple Node.js app using Express app gene
 Create a Dockerfile in your application directory.
 The Dockerfile defines how to build your Docker image.
 Example Dockerfile for a Node.js app:
-# Use an official Node.js runtime as the base image
-FROM node:14
 
-# Set the working directory in the container
-WORKDIR /usr/src/app
+`# Use an official Node.js runtime as the base image`
+`FROM node:14`
 
-# Copy package.json and package-lock.json to the container
-COPY package*.json ./
+`# Set the working directory in the container`
+`WORKDIR /usr/src/app`
 
-# Install app dependencies
-RUN npm install
+`# Copy package.json and package-lock.json to the container`
+`COPY package*.json ./`
 
-# Copy the rest of the application code to the container
-COPY . .
+`# Install app dependencies`
+`RUN npm install`
 
-# Expose the port your app runs on
-EXPOSE 3000
+`# Copy the rest of the application code to the container`
+`COPY . .`
 
-# Define the command to run your app
-CMD ["npm", "start"]
+`# Expose the port your app runs on`
+`EXPOSE 3000`
+
+`# Define the command to run your app`
+`CMD ["npm", "start"]`
 
 3. Build the Docker Image:
 Open a terminal and navigate to your application directory.
