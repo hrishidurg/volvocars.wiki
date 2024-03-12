@@ -47,6 +47,8 @@ docker push public.ecr.aws/r9e5l5l1/hrishi-repo:latest
 
 7. Use the Image in Amazon ECS:
 In your Amazon ECS task definition, specify the Amazon ECR repository URI for your container image.
+https://ap-southeast-2.console.aws.amazon.com/ecr/repositories/public/533267270055/hrishi-repo?region=ap-southeast-2
+
 8. Deploy the Application:
 Create an Amazon ECS cluster and task definition.
 Launch a service using your task definition.
