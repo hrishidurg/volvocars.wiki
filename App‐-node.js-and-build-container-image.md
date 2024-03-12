@@ -31,19 +31,19 @@ Example Dockerfile for a Node.js app:
 3. Build the Docker Image:
 Open a terminal and navigate to your application directory.
 Run the following command to build the Docker image:
-docker build -t my-node-app .
+docker build -t hrishi-repo .
 
 4. Tag the Image:
 Tag your image with the Amazon ECR repository URI:
-docker tag my-node-app:latest <your-account-id>.dkr.ecr.<region>.amazonaws.com/my-node-app:latest
+docker tag hrishi-repo:latest public.ecr.aws/r9e5l5l1/hrishi-repo:latest
 
 5. Authenticate Docker to Amazon ECR:
 Run the following command to authenticate Docker to your Amazon ECR registry:
-aws ecr get-login-password --region <region> | docker login --username AWS --password-stdin <your-account-id>.dkr.ecr.<region>.amazonaws.com
+aws ecr-public get-login-password --region us-east-1 | docker login --username AWS --password-stdin public.ecr.aws/r9e5l5l1
 
 6. Push the Image to Amazon ECR:
 Push your Docker image to Amazon ECR:
-docker push <your-account-id>.dkr.ecr.<region>.amazonaws.com/my-node-app:latest
+docker push public.ecr.aws/r9e5l5l1/hrishi-repo:latest
 
 7. Use the Image in Amazon ECS:
 In your Amazon ECS task definition, specify the Amazon ECR repository URI for your container image.
